@@ -19,11 +19,12 @@
             Roll No.
             <asp:TextBox ID="TextBox2" runat="server"></asp:TextBox>
         </p>
-            <asp:CheckBox ID="CheckBox1" runat="server" OnCheckedChanged="CheckBox_1CheckedChanged"/>
+            <asp:CheckBox ID="CheckBox1" runat="server" OnCheckedChanged="CheckBox1_CheckedChanged"/>
         &nbsp; I accept terms and conditions<p>
 
                                             <asp:Button ID="Button1" runat="server" Text="SUBMIT" OnClick="Button1_Click" />
                                             </p>
+         <asp:Label ID="Label1" runat="server" Text=""></asp:Label>
         
 
         </div>
